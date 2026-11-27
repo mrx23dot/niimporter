@@ -1,0 +1,7 @@
+databaseFile = 'C:/multisim_ultiboard_settings/UsrComp_S.usr'
+
+PIN_NAME_SWAPS={
+  'RESERVED':'NC',
+  'N/C':'NC',
+  'N_C':'NC'
+}
